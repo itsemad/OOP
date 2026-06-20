@@ -14,7 +14,7 @@ class employee:
 emp_1=employee("emad","abdi",5000)
 emp_2=employee("john","movrik",2500)
 
-
+print("hello world ")
 print(emp_1.fullname())
 print(emp_2.fullname())
 
